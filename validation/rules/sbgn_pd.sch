@@ -173,7 +173,7 @@ Schematron validation for SBGN PD
 				$port-class='association' or
 				$port-class='dissociation' or
 				$port-class='phenotype'"  
-				diagnostics="id source port-class">Arc with class production must have source reference to port on glyph with PN classes and target reference to glyph of EPN classes
+				diagnostics="id source port-class">Arc with class production must have source reference to port on glyph with PN classes
 			</iso:assert>
 		</iso:rule> 
 	</iso:pattern> 
